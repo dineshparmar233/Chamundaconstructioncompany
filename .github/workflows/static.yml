@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chamunda Construction Company Hathla</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f8f9fa;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:#0f172a;
+color:white;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+}
+
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('https://images.unsplash.com/photo-1504307651254-35680f356dfd');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:20px;
+max-width:800px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 30px;
+background:#f59e0b;
+color:white;
+text-decoration:none;
+border-radius:5px;
+font-weight:600;
+}
+
+section{
+padding:80px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:38px;
+margin-bottom:50px;
+color:#0f172a;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:10px;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#0f172a;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.project{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.project img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.project-content{
+padding:20px;
+}
+
+.stats{
+background:#0f172a;
+color:white;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+text-align:center;
+}
+
+.stat h2{
+font-size:42px;
+color:#f59e0b;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:10px 0;
+font-size:18px;
+}
+
+footer{
+background:#020617;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:36px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+nav{
+display:none;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Chamunda Construction Company Hathla</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Building Infrastructure For A Better Tomorrow</h1>
+
+<p>
+Trusted Government Construction Contractor specializing in Roads,
+Government Hospitals, Government Schools, Panchayat Buildings,
+Village Development Projects and Civil Infrastructure.
+</p>
+
+<a href="#contact" class="btn">Contact Us</a>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+
+<div>
+<img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5">
+</div>
+
+<div>
+<h3>Chamunda Construction Company Hathla</h3>
+
+<p>
+Chamunda Construction Company Hathla is a professional civil construction company committed to delivering high-quality government infrastructure projects.
+</p>
+
+<br>
+
+<p>
+We specialize in roads, schools, hospitals, public buildings, village development works, drainage systems, and rural infrastructure projects with a focus on quality, safety, and timely completion.
+</p>
+
+</div>
+
+</div>
+</section>
+
+<section id="services">
+
+<h2 class="section-title">Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Road Construction</h3>
+<p>Village roads, highways, internal roads and infrastructure development projects.</p>
+</div>
+
+<div class="card">
+<h3>Government Hospitals</h3>
+<p>Construction and renovation of public healthcare infrastructure.</p>
+</div>
+
+<div class="card">
+<h3>Government Schools</h3>
+<p>Educational buildings and institutional construction projects.</p>
+</div>
+
+<div class="card">
+<h3>Panchayat Buildings</h3>
+<p>Public administration and village development infrastructure.</p>
+</div>
+
+<div class="card">
+<h3>Drainage Projects</h3>
+<p>Water management, sewer systems and drainage solutions.</p>
+</div>
+
+<div class="card">
+<h3>Civil Infrastructure</h3>
+<p>Comprehensive civil engineering and government construction services.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="section-title">Recent Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1503387762-592deb58ef4">
+<div class="project-content">
+<h3>Road Development Project</h3>
+<p>High-quality road infrastructure development.</p>
+</div>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d">
+<div class="project-content">
+<h3>Government Hospital</h3>
+<p>Modern healthcare infrastructure construction.</p>
+</div>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b">
+<div class="project-content">
+<h3>Government School Building</h3>
+<p>Educational infrastructure project.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat">
+<h2>10+</h2>
+<p>Years Experience</p>
+</div>
+
+<div class="stat">
+<h2>100+</h2>
+<p>Projects Completed</p>
+</div>
+
+<div class="stat">
+<h2>50+</h2>
+<p>Government Contracts</p>
+</div>
+
+<div class="stat">
+<h2>100%</h2>
+<p>Quality Commitment</p>
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact">
+
+<p><strong>Chamunda Construction Company Hathla</strong></p>
+
+<p>Hathla, Rajasthan, India</p>
+
+<p>Email: info@chamundaconstruction.com</p>
+
+<p>Phone: +91 XXXXX XXXXX</p>
+
+<p>Government Civil Infrastructure Contractor</p>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Chamunda Construction Company Hathla. All Rights Reserved.
+</footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chamunda Construction Company Hathla</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f8f9fa;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:#0f172a;
+color:white;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+}
+
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('https://images.unsplash.com/photo-1504307651254-35680f356dfd');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:20px;
+max-width:800px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 30px;
+background:#f59e0b;
+color:white;
+text-decoration:none;
+border-radius:5px;
+font-weight:600;
+}
+
+section{
+padding:80px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:38px;
+margin-bottom:50px;
+color:#0f172a;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:10px;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#0f172a;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.project{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.project img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.project-content{
+padding:20px;
+}
+
+.stats{
+background:#0f172a;
+color:white;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+text-align:center;
+}
+
+.stat h2{
+font-size:42px;
+color:#f59e0b;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:10px 0;
+font-size:18px;
+}
+
+footer{
+background:#020617;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:36px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+nav{
+display:none;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Chamunda Construction Company Hathla</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Building Infrastructure For A Better Tomorrow</h1>
+
+<p>
+Trusted Government Construction Contractor specializing in Roads,
+Government Hospitals, Government Schools, Panchayat Buildings,
+Village Development Projects and Civil Infrastructure.
+</p>
+
+<a href="#contact" class="btn">Contact Us</a>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+
+<div>
+<img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5">
+</div>
+
+<div>
+<h3>Chamunda Construction Company Hathla</h3>
+
+<p>
+Chamunda Construction Company Hathla is a professional civil construction company committed to delivering high-quality government infrastructure projects.
+</p>
+
+<br>
+
+<p>
+We specialize in roads, schools, hospitals, public buildings, village development works, drainage systems, and rural infrastructure projects with a focus on quality, safety, and timely completion.
+</p>
+
+</div>
+
+</div>
+</section>
+
+<section id="services">
+
+<h2 class="section-title">Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Road Construction</h3>
+<p>Village roads, highways, internal roads and infrastructure development projects.</p>
+</div>
+
+<div class="card">
+<h3>Government Hospitals</h3>
+<p>Construction and renovation of public healthcare infrastructure.</p>
+</div>
+
+<div class="card">
+<h3>Government Schools</h3>
+<p>Educational buildings and institutional construction projects.</p>
+</div>
+
+<div class="card">
+<h3>Panchayat Buildings</h3>
+<p>Public administration and village development infrastructure.</p>
+</div>
+
+<div class="card">
+<h3>Drainage Projects</h3>
+<p>Water management, sewer systems and drainage solutions.</p>
+</div>
+
+<div class="card">
+<h3>Civil Infrastructure</h3>
+<p>Comprehensive civil engineering and government construction services.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="section-title">Recent Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1503387762-592deb58ef4">
+<div class="project-content">
+<h3>Road Development Project</h3>
+<p>High-quality road infrastructure development.</p>
+</div>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d">
+<div class="project-content">
+<h3>Government Hospital</h3>
+<p>Modern healthcare infrastructure construction.</p>
+</div>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b">
+<div class="project-content">
+<h3>Government School Building</h3>
+<p>Educational infrastructure project.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat">
+<h2>10+</h2>
+<p>Years Experience</p>
+</div>
+
+<div class="stat">
+<h2>100+</h2>
+<p>Projects Completed</p>
+</div>
+
+<div class="stat">
+<h2>50+</h2>
+<p>Government Contracts</p>
+</div>
+
+<div class="stat">
+<h2>100%</h2>
+<p>Quality Commitment</p>
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact">
+
+<p><strong>Chamunda Construction Company Hathla</strong></p>
+
+<p>Hathla, Rajasthan, India</p>
+
+<p>Email: info@chamundaconstruction.com</p>
+
+<p>Phone: +91 XXXXX XXXXX</p>
+
+<p>Government Civil Infrastructure Contractor</p>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Chamunda Construction Company Hathla. All Rights Reserved.
+</footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chamunda Construction Company Hathla</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f8f9fa;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:#0f172a;
+color:white;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+}
+
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('https://images.unsplash.com/photo-1504307651254-35680f356dfd');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:20px;
+max-width:800px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 30px;
+background:#f59e0b;
+color:white;
+text-decoration:none;
+border-radius:5px;
+font-weight:600;
+}
+
+section{
+padding:80px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:38px;
+margin-bottom:50px;
+color:#0f172a;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:10px;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#0f172a;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.project{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.project img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.project-content{
+padding:20px;
+}
+
+.stats{
+background:#0f172a;
+color:white;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+text-align:center;
+}
+
+.stat h2{
+font-size:42px;
+color:#f59e0b;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:10px 0;
+font-size:18px;
+}
+
+footer{
+background:#020617;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:36px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+nav{
+display:none;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Chamunda Construction Company Hathla</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Building Infrastructure For A Better Tomorrow</h1>
+
+<p>
+Trusted Government Construction Contractor specializing in Roads,
+Government Hospitals, Government Schools, Panchayat Buildings,
+Village Development Projects and Civil Infrastructure.
+</p>
+
+<a href="#contact" class="btn">Contact Us</a>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+
+<div>
+<img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5">
+</div>
+
+<div>
+<h3>Chamunda Construction Company Hathla</h3>
+
+<p>
+Chamunda Construction Company Hathla is a professional civil construction company committed to delivering high-quality government infrastructure projects.
+</p>
+
+<br>
+
+<p>
+We specialize in roads, schools, hospitals, public buildings, village development works, drainage systems, and rural infrastructure projects with a focus on quality, safety, and timely completion.
+</p>
+
+</div>
+
+</div>
+</section>
+
+<section id="services">
+
+<h2 class="section-title">Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Road Construction</h3>
+<p>Village roads, highways, internal roads and infrastructure development projects.</p>
+</div>
+
+<div class="card">
+<h3>Government Hospitals</h3>
+<p>Construction and renovation of public healthcare infrastructure.</p>
+</div>
+
+<div class="card">
+<h3>Government Schools</h3>
+<p>Educational buildings and institutional construction projects.</p>
+</div>
+
+<div class="card">
+<h3>Panchayat Buildings</h3>
+<p>Public administration and village development infrastructure.</p>
+</div>
+
+<div class="card">
+<h3>Drainage Projects</h3>
+<p>Water management, sewer systems and drainage solutions.</p>
+</div>
+
+<div class="card">
+<h3>Civil Infrastructure</h3>
+<p>Comprehensive civil engineering and government construction services.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="section-title">Recent Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1503387762-592deb58ef4">
+<div class="project-content">
+<h3>Road Development Project</h3>
+<p>High-quality road infrastructure development.</p>
+</div>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d">
+<div class="project-content">
+<h3>Government Hospital</h3>
+<p>Modern healthcare infrastructure construction.</p>
+</div>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b">
+<div class="project-content">
+<h3>Government School Building</h3>
+<p>Educational infrastructure project.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat">
+<h2>10+</h2>
+<p>Years Experience</p>
+</div>
+
+<div class="stat">
+<h2>100+</h2>
+<p>Projects Completed</p>
+</div>
+
+<div class="stat">
+<h2>50+</h2>
+<p>Government Contracts</p>
+</div>
+
+<div class="stat">
+<h2>100%</h2>
+<p>Quality Commitment</p>
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact">
+
+<p><strong>Chamunda Construction Company Hathla</strong></p>
+
+<p>Hathla, Rajasthan, India</p>
+
+<p>Email: info@chamundaconstruction.com</p>
+
+<p>Phone: +91 XXXXX XXXXX</p>
+
+<p>Government Civil Infrastructure Contractor</p>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Chamunda Construction Company Hathla. All Rights Reserved.
+</footer>
+
+</body>
+</html>
